@@ -43,7 +43,7 @@
     "dependencies": {
         "@semaphore-protocol/data": "4.5.0",
         "@semaphore-protocol/utils": "4.5.0",
-        "axios": "^1.6.7",
+        "axios": "^1.15.2",
         "boxen": "^7.1.1",
         "chalk": "^5.3.0",
         "commander": "^12.0.0",
